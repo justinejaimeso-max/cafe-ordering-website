@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+
+# Environment Variables (HUWAG ISAMA)
+.env
+.env.local
+.env.*.local
+.env.app
+
+# Build outputs
+/dist
+/build
+
+# Mobile platforms (Capacitor/Android/iOS)
+/android
+/ios
+*.apk
+
+# IDE and OS files
+.vscode
+.DS_Store
+Thumbs.db

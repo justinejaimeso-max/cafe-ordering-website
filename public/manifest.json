@@ -1,0 +1,23 @@
+{
+  "name": "Brew & Bloom",
+  "short_name": "Brew & Bloom",
+  "description": "Artisan coffee, crafted with passion.",
+  "start_url": "./menu",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2C1810",
+  "theme_color": "#2C1810",
+  "icons": [
+    {
+      "src": "apple-touch-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ORD-947941",
+    "customerId": "user-1782568247386",
+    "customerName": "Justine Jaimes Ornido",
+    "customerEmail": "justinejaimeso@gmail.com",
+    "customerPhone": "09452511867",
+    "items": [
+      {
+        "id": 1,
+        "name": "Espresso",
+        "price": "₱120",
+        "priceNum": 120,
+        "quantity": 1
+      },
+      {
+        "id": 2,
+        "name": "Cappuccino",
+        "price": "₱165",
+        "priceNum": 165,
+        "quantity": 2
+      }
+    ],
+    "notes": "",
+    "total": 450,
+    "status": "completed",
+    "createdAt": "2026-06-28T02:49:07.963Z",
+    "updatedAt": "2026-06-28T02:49:51.807Z"
+  },
+  {
+    "id": "ORD-819794",
+    "customerId": "user-1782568247386",
+    "customerName": "Justine Jaimes Ornido",
+    "customerEmail": "justinejaimeso@gmail.com",
+    "customerPhone": "09452511867",
+    "items": [
+      {
+        "id": 1,
+        "name": "Espresso",
+        "price": "₱120",
+        "priceNum": 120,
+        "quantity": 1
+      }
+    ],
+    "notes": "",
+    "total": 120,
+    "status": "completed",
+    "createdAt": "2026-06-27T14:33:39.794Z",
+    "updatedAt": "2026-06-27T18:11:20.449Z",
+    "rating": 5,
+    "ratedAt": "2026-06-27T18:11:20.448Z"
+  },
+  {
+    "id": "ORD-664699",
+    "customerId": "user-1782568247386",
+    "customerName": "Justine Jaimes Ornido",
+    "customerEmail": "justinejaimeso@gmail.com",
+    "customerPhone": "09452511867",
+    "items": [
+      {
+        "id": 1,
+        "name": "Espresso",
+        "price": "P120",
+        "priceNum": 120,
+        "quantity": 1
+      }
+    ],
+    "notes": "",
+    "total": 120,
+    "status": "cancelled",
+    "createdAt": "2026-06-27T14:31:04.699Z",
+    "updatedAt": "2026-06-27T14:34:34.295Z"
+  }
+]

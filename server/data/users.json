@@ -1,0 +1,18 @@
+[
+  {
+    "id": "admin-1",
+    "name": "Shop Admin",
+    "email": "admin@brewandbloom.com",
+    "password": "admin123",
+    "phone": "+639171234567",
+    "role": "admin"
+  },
+  {
+    "id": "user-1782568247386",
+    "name": "Justine Jaimes Ornido",
+    "email": "justinejaimeso@gmail.com",
+    "phone": "09452511867",
+    "password": "Justineornido",
+    "role": "customer"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "appId": "com.brewandbloom.app",
+  "appName": "Brew & Bloom",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

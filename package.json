@@ -1,0 +1,47 @@
+{
+  "name": "brew-and-bloom",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n client,api -c cyan,magenta \"vite\" \"node server/index.js\"",
+    "dev:client": "vite",
+    "dev:server": "node server/index.js",
+    "build": "vite build",
+    "build:app": "vite build --mode app",
+    "preview": "vite preview",
+    "cap:sync": "npm run build:app && npx cap sync",
+    "cap:sync:android": "npm run build:app && npx cap sync android",
+    "cap:sync:ios": "npm run build:app && npx cap sync ios",
+    "cap:open": "npx cap open android",
+    "cap:open:ios": "npx cap open ios",
+    "cap:apk": "npm run cap:sync:android && cd android && gradlew.bat assembleDebug && cd .. && node -e \"const fs=require('fs');const p='android/app/build/outputs/apk/debug/app-debug.apk';fs.copyFileSync(p,'BrewAndBloom-debug.apk');console.log('APK copied to BrewAndBloom-debug.apk');\"",
+    "cap:ios": "npm run cap:sync:ios && npx cap open ios",
+    "assets:icons": "node scripts/generate-app-assets.mjs && npx capacitor-assets generate --android --ios",
+    "cap:run": "npm run cap:sync:android && npx cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.4.1",
+    "@capacitor/app": "^8.1.0",
+    "@capacitor/cli": "^8.4.1",
+    "@capacitor/core": "^8.4.1",
+    "@capacitor/ios": "^8.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "lucide-react": "^1.21.0",
+    "multer": "^2.2.0",
+    "nodemailer": "^7.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.18.0",
+    "twilio": "^5.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@vitejs/plugin-react": "^4.5.2",
+    "concurrently": "^9.2.0",
+    "sharp": "^0.35.2",
+    "vite": "^6.3.5"
+  }
+}
